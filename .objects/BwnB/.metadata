@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge COVID - Coronavirus Statistics - Worldometer",
+  "Type": "App",
+  "Id": "BwnBWLXJlkqZ4XnKIbnKIg",
+  "Reference": "ktmdv--yIk-cWejKL-0PBg/BwnBWLXJlkqZ4XnKIbnKIg",
+  "Created": "2025-08-17T10:50:57.7395905Z",
+  "Updated": "2025-08-17T10:50:57.7395905Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge COVID - Coronavirus Statistics - Worldom",
+  "Type": "Screen",
+  "Id": "aopc8eitFEqIZtnG5HKzSQ",
+  "Reference": "ktmdv--yIk-cWejKL-0PBg/aopc8eitFEqIZtnG5HKzSQ",
+  "ParentRef": "ktmdv--yIk-cWejKL-0PBg/lMo4-Okz5kGTQmEp5NjH2Q",
+  "Created": "2025-08-17T10:50:57.7680966Z",
+  "Updated": "2025-08-17T10:50:57.7680966Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
